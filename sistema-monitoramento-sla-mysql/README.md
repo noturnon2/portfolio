@@ -108,7 +108,7 @@ erDiagram
 ## 📂 Estrutura do Repositório
 
 ```text
-├── Docs/
+├── docs/
 │   └── Vários                    # Documentos e imagens de evidências de uso do sistema. 
 ├── scripts/
 │   └── Chamados_Faker.ipynb      # Gerador da massa de 2.000 chamados e histórico em CSV via Google Colab usando a biblioteca Faker.
