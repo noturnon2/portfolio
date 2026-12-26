@@ -108,14 +108,16 @@ erDiagram
 ## 📂 Estrutura do Repositório
 
 ```text
+├── Docs/
+│   └── Vários                    # Documentos e imagens de evidências de uso do sistema. 
+├── scripts/
+│   └── Chamados_Faker.ipynb      # Gerador da massa de 2.000 chamados e histórico em CSV via Google Colab usando a biblioteca Faker.
 ├── sql/
 │   ├── 01_schema_postgres.sql    # DDL: Tabelas, constraints, chaves estrangeiras e índices
 │   ├── 02_seed_data.sql          # DML: Cadastro de equipes, analistas, sistemas e SLAs
 │   └── 03_analytics_views.sql    # Consultas analíticas e Views para relatórios gerenciais
 │   └── 04_Views.sql              # Código das Views para consulta facilitada.
 │   └── 05_Consulta.sql           # Comandos para consulta direta no banco
-├── scripts/
-│   └── Chamados_Faker.ipynb     # Gerador da massa de 2.000 chamados e histórico em CSV via Google Colab usando a biblioteca Faker.
 └── README.md
 ```
 
