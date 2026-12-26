@@ -115,7 +115,7 @@ erDiagram
 │   └── 04_Views.sql              # Código das Views para consulta facilitada.
 │   └── 05_Consulta.sql           # Comandos para consulta direta no banco
 ├── scripts/
-│   └── gerar_chamados.py     # Gerador da massa de 2.000 chamados e histórico em CSV
+│   └── Chamados_Faker.ipynb     # Gerador da massa de 2.000 chamados e histórico em CSV via Google Colab usando a biblioteca Faker.
 └── README.md
 ```
 
