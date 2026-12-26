@@ -1,1 +1,20 @@
 # Lista de CNPJs (válidos, baixados e inválidos) para testar
+
+import os
+
+os.makedirs("data", exist_ok=True)
+
+conteudo_csv = """cnpj,origem_sistema
+00000000000191,ERP_COMPRAS
+33000167000101,CRM_VENDAS
+60746948000112,PORTAL_FORNECEDORES
+06990590000123,CRM_VENDAS
+15436940000103,ERP_COMPRAS
+11111111000111,CRM_VENDAS
+99999999000199,PORTAL_FORNECEDORES
+"""
+
+with open("data/entrada_cnpjs.csv", "w", encoding="utf-8") as f:
+    f.write(conteudo_csv.strip())
+
+print("Arquivo data/entrada_cnpjs.csv criado com sucesso!")
