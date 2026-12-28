@@ -1,2 +1,4 @@
 requiremnts:
 requests>=2.31.0
+
+pip install -r requirements.txt
