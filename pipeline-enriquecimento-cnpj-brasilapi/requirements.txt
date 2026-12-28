@@ -1,1 +1,2 @@
-requiremnts
+requiremnts:
+requests>=2.31.0
