@@ -119,4 +119,4 @@ Cruzamento relacional (`LEFT JOIN` 1:N) entre os dados cadastrais das empresas e
 
 **[Luiz Marques]**  
 Graduado em Ciência da Computação | Pós-graduado em Dados  
-[LinkedIn](https://linkedin.com/luizcardineli) • [GitHub](https://github.com/noturnon2)
+[LinkedIn](https://linkedin.com/in/luizcardineli/) • [GitHub](https://github.com/noturnon2)
