@@ -96,22 +96,22 @@ Para facilitar o consumo por ferramentas de BI ou equipes de sustentação, fora
 ### 1. Indicadores Gerais da Integração (`vw_taxa_sucesso_integracao`)
 Monitora o volume total processado, taxas percentuais de sucesso/falha e latência média da API externa (71,43% de sucesso e 28,57% barrados na validação local, com latência média de 206,86 ms).
 
-![Taxa de Sucesso da Integração](docs/vw_taxa_sucesso_integracao.png)
+![Taxa de Sucesso da Integração](docs/Taxa_Sucesso_Integracao.png)
 
 ### 2. Auditoria de Saúde e Latência (`vw_auditoria_saude_integracao`)
 Agrupa os resultados por status de processamento, evidenciando que CNPJs inválidos têm latência `0 ms` por serem bloqueados antes do consumo de rede.
 
-![Auditoria de Saúde da Integração](docs/vw_auditoria_saude_integracao.png)
+![Auditoria de Saúde da Integração](docs/Auditoria_Saude.png)
 
 ### 3. Rastreabilidade de Falhas e Validação Preventiva
 Consulta direta na tabela `logs_integracao_api` exibindo o motivo exato das rejeições (falha nos dígitos verificadores pelo algoritmo Módulo 11).
 
-![Rastreabilidade de Falhas](docs/rastreabilidade_falhas_sql.png)
+![Rastreabilidade de Falhas](docs/Rastreabilidade_falhas.png)
 
 ### 4. Consolidação de Empresas e Quadro Societário (`vw_empresas_quadro_societario`)
 Cruzamento relacional (`LEFT JOIN` 1:N) entre os dados cadastrais das empresas e a contagem de sócios/administradores extraídos do JSON da BrasilAPI.
 
-![Empresas e Quadro Societário](docs/vw_empresas_quadro_societario.png)
+![Empresas e Quadro Societário](docs/Empresas-Quadro_Societario.png)
 
 ---
 
