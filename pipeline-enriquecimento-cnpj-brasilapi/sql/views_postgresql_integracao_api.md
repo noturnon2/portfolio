@@ -24,9 +24,6 @@ As consultas consideram a existência das seguintes tabelas e colunas:
 -   `socios_empresas`
     -   `id_socio`
     -   `cnpj_empresa`
-
-> Ajuste os nomes caso sua estrutura real tenha colunas diferentes.
-
 ------------------------------------------------------------------------
 
 ## 1. Auditoria de saúde da integração
