@@ -106,12 +106,12 @@ Agrupa os resultados por status de processamento, evidenciando que CNPJs inváli
 ### 3. Rastreabilidade de Falhas e Validação Preventiva
 Consulta direta na tabela `logs_integracao_api` exibindo o motivo exato das rejeições (falha nos dígitos verificadores pelo algoritmo Módulo 11).
 
-![Rastreabilidade de Falhas](docs/Consulta_Direta.png)
+![Rastreabilidade de Falhas](docs/Consulta_Direta_bd.png)
 
 ### 4. Consolidação de Empresas e Quadro Societário (`vw_empresas_quadro_societario`)
 Cruzamento relacional (`LEFT JOIN` 1:N) entre os dados cadastrais das empresas e a contagem de sócios/administradores extraídos do JSON da BrasilAPI.
 
-![Empresas e Quadro Societário](docs/Empresas-Quadro_Societario.png)
+![Empresas e Quadro Societário](docs/Empresas_Quadro_Societario.png)
 
 ---
 
