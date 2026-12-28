@@ -217,10 +217,11 @@ ORDER BY table_name;
 
   `vw_rastreabilidade_falhas_integracao`   Investigação de falhas  Erros, status HTTP e
                                                                    CNPJs consultados
-
-  `vw_taxa_sucesso_integracao`             Indicadores gerais da   Taxas de sucesso/falha
+                                                                   
+   `vw_taxa_sucesso_integracao`             Indicadores gerais da   Taxas de sucesso/falha
                                            API                     e latência média
-  ----------------------------------------------------------------------------------------
+                                           
+   ----------------------------------------------------------------------------------------
 
 ## 7. Integração com Power BI
 
