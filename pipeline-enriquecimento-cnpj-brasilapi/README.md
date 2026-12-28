@@ -96,7 +96,7 @@ Para facilitar o consumo por ferramentas de BI ou equipes de sustentação, fora
 ### 1. Indicadores Gerais da Integração (`vw_taxa_sucesso_integracao`)
 Monitora o volume total processado, taxas percentuais de sucesso/falha e latência média da API externa (71,43% de sucesso e 28,57% barrados na validação local, com latência média de 206,86 ms).
 
-![Taxa de Sucesso da Integração](docs/Taxa_Sucesso_Integracao.png)
+![Taxa de Sucesso da Integração](docs/Taxas_Sucesso_Integracao.png)
 
 ### 2. Auditoria de Saúde e Latência (`vw_auditoria_saude_integracao`)
 Agrupa os resultados por status de processamento, evidenciando que CNPJs inválidos têm latência `0 ms` por serem bloqueados antes do consumo de rede.
