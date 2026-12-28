@@ -31,3 +31,38 @@ SELECT
 FROM logs_integracao_api
 WHERE resultado <> 'SUCESSO'
 ORDER BY data_execucao DESC;
+
+-- 4. Taxa de sucesso das integrações
+SELECT
+    COUNT(*) AS total_requisicoes,
+
+    COUNT(*) FILTER (
+        WHERE resultado = 'SUCESSO'
+    ) AS requisicoes_sucesso,
+
+    COUNT(*) FILTER (
+        WHERE resultado <> 'SUCESSO'
+           OR resultado IS NULL
+    ) AS requisicoes_falha,
+
+    ROUND(
+        COUNT(*) FILTER (
+            WHERE resultado = 'SUCESSO'
+        ) * 100.0 / NULLIF(COUNT(*), 0),
+        2
+    ) AS taxa_sucesso_percentual,
+
+    ROUND(
+        COUNT(*) FILTER (
+            WHERE resultado <> 'SUCESSO'
+               OR resultado IS NULL
+        ) * 100.0 / NULLIF(COUNT(*), 0),
+        2
+    ) AS taxa_falha_percentual,
+
+    ROUND(AVG(tempo_resposta_ms), 2)
+        AS latencia_media_ms,
+
+    MAX(data_execucao) AS ultima_execucao
+
+FROM logs_integracao_api;
